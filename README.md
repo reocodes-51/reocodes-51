@@ -107,16 +107,6 @@
 
 ---
 
-## Currently Learning
-
-- Advanced Backend Development
-- Cloud Computing
-- System Design
-- Advanced Data Structures & Algorithms
-- Machine Learning
-
----
-
 ## Connect With Me
 
 <p align="center">
