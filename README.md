@@ -16,8 +16,6 @@
 
 - B.Tech in **Electronics & Communication Engineering** @ **IIITDM Jabalpur**
 - Passionate about **Full Stack Development**, **Backend Engineering**, and **AI/ML**
-- Building scalable applications using **React, Node.js, Express.js, MongoDB & Next.js**
-- Continuously improving **Data Structures & Algorithms**
 - Active Hackathon Participant & Real-World Project Builder
 - Currently learning **System Design**, **Cloud Computing**, **Backend Architecture**, and **Advanced DSA**
 - **3★ @ CodeChef** ( Max Rating - 1678 ) , **Pupil @ Codeforces** ( Max Rating - 1245 ) , **650+ DSA problems solved** across **LeetCode, Codeforces, and CodeChef**
